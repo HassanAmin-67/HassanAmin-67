@@ -1,98 +1,43 @@
-<div align="center">
+# Hi, I'm Hassan Amin
 
-# Hassan Amin
-### Software Engineer · React · Flutter · AI-Assisted Dev
+Software engineer in Lahore, Pakistan. I build web apps, Android apps and AI agents, from the screen you touch to the database underneath.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-amin-b09319246/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassanamin.6007@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HassanAmin-67)
+**[Try my projects](https://hassan-amin-dev.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/hassan-amin-b09319246/) · [Email](mailto:hassanamin.6007@gmail.com) · Open to work, in Lahore or remote
 
-</div>
+## Android apps
 
----
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/HassanAmin-67/Tallywise"><img src="https://raw.githubusercontent.com/HassanAmin-67/Tallywise/main/screenshots/home.png" width="190" alt="Tallywise home screen with balance and budgets"></a></td>
+    <td align="center"><a href="https://github.com/HassanAmin-67/Tallywise"><img src="https://raw.githubusercontent.com/HassanAmin-67/Tallywise/main/screenshots/charts.png" width="190" alt="Tallywise charts of spending by category"></a></td>
+    <td align="center"><a href="https://github.com/HassanAmin-67/Prayer-Tracker"><img src="https://raw.githubusercontent.com/HassanAmin-67/Prayer-Tracker/main/screenshots/home-screen.png" width="190" alt="Prayer Tracker home screen with today's prayers"></a></td>
+    <td align="center"><a href="https://github.com/HassanAmin-67/Prayer-Tracker"><img src="https://raw.githubusercontent.com/HassanAmin-67/Prayer-Tracker/main/screenshots/qibla.png" width="190" alt="Prayer Tracker Qibla compass"></a></td>
+  </tr>
+</table>
 
-### 👋 About Me
+- **[Tallywise](https://github.com/HassanAmin-67/Tallywise)** is an expense tracker that works offline and keeps all your data on your phone. Built with Flutter and SQLite.
+- **[Prayer Tracker](https://github.com/HassanAmin-67/Prayer-Tracker)** has offline prayer times, azaan reminders, a Qibla compass and a home-screen widget. Built with Flutter and Kotlin.
 
-Fresh Computer Science graduate from **FAST-NUCES Lahore** with hands-on experience building responsive frontend systems and real-world applications. I have worked in founding-stage startups, contributed to EdTech platforms, and built an IoT home automation system from scratch.
+## More projects
 
-I believe a great software engineer is not defined by one language or framework — but by the ability to **adapt, learn fast, and solve real problems.**
+- **[Movie Search](https://github.com/HassanAmin-67/Movies_Search_FullStack)**: find films and save favourites. React, Express and PostgreSQL.
+- **Job Fit Analyzer**: an AI agent that scores job postings against my background. n8n and Gemini.
+- **SmartSwitch**: my final year project, built in a team of three. It controls home lights and fans from a phone over a local router, with no internet. ESP8266 and Flutter.
+- **[Asphalt Leaderboard](https://github.com/HassanAmin-67/Asphalt_Leaderboad)**: live rankings and charts for game tournaments. JavaScript.
 
----
+## Experience
 
-### 🛠️ Tech Stack
+| When | Role |
+| --- | --- |
+| Aug to Sep 2026 | **Junior Software Developer, Groqify Inc.** Tested and fixed the platform across the frontend, backend and database. |
+| Jun to Aug 2025 | **Software Engineering Intern, Groqify Inc.** Only frontend engineer on a founding team of five. Built a corporate training platform with React and Redux. |
+| Jun to Jul 2024 | **Product Engineering Intern, Edkasa.** Researched EdTech tools. One was shortlisted for production. |
 
-| Category | Technologies |
-|---|---|
-| **Frontend** | React.js, JavaScript (ES6+), Tailwind CSS, HTML5, CSS3 |
-| **Mobile** | Flutter, Dart |
-| **State & Testing** | Redux, React Testing Library |
-| **Hardware & IoT** | ESP8266, Relay Modules, Local Area Networking |
-| **Tools & AI** | Git, GitHub, VS Code, Cursor AI, LLM Workflows |
-| **Design & Workflow** | Figma, Agile/Scrum, Remote Collaboration |
+BS Computer Science, FAST-NU Lahore, 2021 to 2026. CS50x, Harvard University via edX, 2025.
 
----
+## What I use
 
-### 💼 Experience
-
-**Software Engineering Intern — Groqify** *(Jun 2025 – Aug 2025 · Remote)*
-- Primary Frontend Engineer in a 5-person founding team
-- Built responsive interfaces for a corporate training platform using React.js & Tailwind CSS
-- Owned global state management with Redux across complex multi-user sessions
-- Facilitated user testing with 30+ participants and implemented iterative UX improvements
-- Integrated Cursor AI & LLM workflows into daily sprints to accelerate feature delivery
-
-**Product Engineering Intern — Edkasa** *(Jun 2024 – Jul 2024 · Lahore)*
-- Collaborated with cross-functional teams on a digital learning platform
-- Contributed to classroom model redesign improving usability and reducing setup time
-- Completed onboarding in 2 weeks and actively participated in Agile sprint cycles
-
----
-
-### 🚀 Featured Projects
-
-**🏠 SmartSwitch — Home Automation System** *(Final Year Project)*
-> Control home appliances from your phone — no internet required.
-- Built a local area network using **ESP8266 microcontroller** as a WiFi access point
-- Controlled appliances via **relay modules** through a mobile app and web interface
-- Entire system works **offline** — no cloud, no internet dependency
-
-**🎓 Corporate Training Interface — Groqify**
-> Responsive UI for an interactive corporate learning platform
-- Built with React.js, focused on accessibility and real-time interaction
-- Collaborated with a remote engineering team using GitHub for version control
-
-**✅ Automated UI Validation System**
-> Login and authentication module with automated UI validation
-- Reduced login errors and improved input validation UX
-
----
-
-### 🎓 Education
-
-**BS Computer Science** — FAST-NUCES Lahore *(Dec 2025)*
-
----
-
-### 📜 Certifications
-
-- CS50x: Introduction to Computer Science — Harvard University (via edX)
-- FSPC Coding Competition — FAST-NUCES Lahore
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Hassan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=HassanAmin-67&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HassanAmin-67&layout=compact&theme=dark&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-*"Adaptability is the most important quality of a software engineer."*
-
-</div>
+**Web:** React, TypeScript, Redux, Tailwind CSS, Node.js, Express<br>
+**Mobile and hardware:** Flutter, Dart, Kotlin, ESP8266<br>
+**Data:** PostgreSQL, Supabase, MySQL, SQLite, MongoDB<br>
+**AI:** n8n, Gemini API, prompt engineering, Cursor and Claude
